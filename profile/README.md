@@ -8,7 +8,7 @@ Fiecare proiect are **etape**. La fiecare etapă puteți descărca codul, citi t
 
 | Curs | Proiect | Ultima etapă publicată | Document Word |
 |------|---------|------------------------|---------------|
-| Baze de date | [HealthMonitor DB](https://github.com/ieeia-cursuri/HealthMonitor-DataBase-proiect) – monitorizarea la distanță a pacienților, PostgreSQL 18 | [`etapa-08`](https://github.com/ieeia-cursuri/HealthMonitor-DataBase-proiect/releases/tag/etapa-08) – Interogări pe mai multe tabele: JOIN | [Releases](https://github.com/ieeia-cursuri/HealthMonitor-DataBase-proiect/releases) |
+| Baze de date | [HealthMonitor DB](https://github.com/ieeia-cursuri/HealthMonitor-DataBase-proiect) – monitorizarea la distanță a pacienților, PostgreSQL 18 | [`etapa-09`](https://github.com/ieeia-cursuri/HealthMonitor-DataBase-proiect/releases/tag/etapa-09) – Agregarea datelor de măsurare | [Releases](https://github.com/ieeia-cursuri/HealthMonitor-DataBase-proiect/releases) |
 
 ## Cum lucrați cu o etapă
 
