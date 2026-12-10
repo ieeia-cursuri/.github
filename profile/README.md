@@ -9,7 +9,7 @@ Fiecare proiect are **etape**. La fiecare etapă puteți descărca codul, citi t
 | Curs | Proiect | Ultima etapă publicată | Document Word |
 |------|---------|------------------------|---------------|
 | Baze de date | [HealthMonitor DB](https://github.com/ieeia-cursuri/HealthMonitor-DataBase-proiect) – monitorizarea la distanță a pacienților, PostgreSQL 18 | [`etapa-14`](https://github.com/ieeia-cursuri/HealthMonitor-DataBase-proiect/releases/tag/etapa-14) – Predarea proiectului | [Releases](https://github.com/ieeia-cursuri/HealthMonitor-DataBase-proiect/releases) |
-| Aplicații web | [Aplicația web HealthMonitor](https://github.com/ieeia-cursuri/HealthMonitor-Aplicatie-proiect) – interfața web a bazei HealthMonitor: NestJS, Prisma, React, WebSocket, Docker | [`etapa-07`](https://github.com/ieeia-cursuri/HealthMonitor-Aplicatie-proiect/releases/tag/etapa-07) – Rapoarte și teste automate | [Releases](https://github.com/ieeia-cursuri/HealthMonitor-Aplicatie-proiect/releases) |
+| Aplicații web | [Aplicația web HealthMonitor](https://github.com/ieeia-cursuri/HealthMonitor-Aplicatie-proiect) – interfața web a bazei HealthMonitor: NestJS, Prisma, React, WebSocket, Docker | [`etapa-08`](https://github.com/ieeia-cursuri/HealthMonitor-Aplicatie-proiect/releases/tag/etapa-08) – Autentificare și autorizare | [Releases](https://github.com/ieeia-cursuri/HealthMonitor-Aplicatie-proiect/releases) |
 
 ## Cum lucrați cu o etapă
 
