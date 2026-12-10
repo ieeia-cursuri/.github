@@ -10,7 +10,7 @@ Fiecare proiect are **etape**. La fiecare etapă puteți descărca codul, citi t
 |------|---------|------------------------|---------------|
 | Baze de date | [HealthMonitor DB](https://github.com/ieeia-cursuri/HealthMonitor-DataBase-proiect) – monitorizarea la distanță a pacienților, PostgreSQL 18 | [`etapa-14`](https://github.com/ieeia-cursuri/HealthMonitor-DataBase-proiect/releases/tag/etapa-14) – Predarea proiectului | [Releases](https://github.com/ieeia-cursuri/HealthMonitor-DataBase-proiect/releases) |
 | Aplicații web | [Aplicația web HealthMonitor](https://github.com/ieeia-cursuri/HealthMonitor-Aplicatie-proiect) – interfața web a bazei HealthMonitor: NestJS, Prisma, React, WebSocket, Docker | [`etapa-14`](https://github.com/ieeia-cursuri/HealthMonitor-Aplicatie-proiect/releases/tag/etapa-14) – Predarea proiectului | [Releases](https://github.com/ieeia-cursuri/HealthMonitor-Aplicatie-proiect/releases) |
-| Baze de date | [eLibrary DB](https://github.com/ieeia-cursuri/eLibrary-DataBase-proiect) – baza de date BIBLIOTECA, Oracle 21c XE, SQL și PL/SQL | [`etapa-12`](https://github.com/ieeia-cursuri/eLibrary-DataBase-proiect/releases/tag/etapa-12) – Triggere, pachete și proiectul final | [Releases](https://github.com/ieeia-cursuri/eLibrary-DataBase-proiect/releases) |
+| Baze de date | [eLibrary DB](https://github.com/ieeia-cursuri/eLibrary-DataBase-proiect) – baza de date BIBLIOTECA, Oracle 21c XE, SQL și PL/SQL | [`etapa-13`](https://github.com/ieeia-cursuri/eLibrary-DataBase-proiect/releases/tag/etapa-13) – Probleme de sinteză | [Releases](https://github.com/ieeia-cursuri/eLibrary-DataBase-proiect/releases) |
 
 ## Cum lucrați cu o etapă
 
