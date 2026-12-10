@@ -1,0 +1,28 @@
+# Cursuri IEEIA – proiecte practice
+
+Bine ați venit! Aici găsiți proiectele de laborator, construite pas cu pas.
+Fiecare proiect are **etape**. La fiecare etapă puteți descărca codul, citi teoria
+și partea practică (online sau în Word) și rula testele.
+
+## Proiecte
+
+| Curs | Proiect | Ultima etapă publicată | Document Word |
+|------|---------|------------------------|---------------|
+| Baze de date | [HealthMonitor DB](https://github.com/ieeia-cursuri/HealthMonitor-DataBase-proiect) – monitorizarea la distanță a pacienților, PostgreSQL 18 | [`etapa-00`](https://github.com/ieeia-cursuri/HealthMonitor-DataBase-proiect/releases/tag/etapa-00) – Introducere | [Releases](https://github.com/ieeia-cursuri/HealthMonitor-DataBase-proiect/releases) |
+
+## Cum lucrați cu o etapă
+
+1. Intrați în repo-ul proiectului → **Releases** → alegeți etapa (ex: `etapa-03`).
+2. Descărcați **Source code (zip)** și documentul Word atașat.
+3. Citiți lecția: `docs/03-....md` (se vede direct pe GitHub) sau documentul Word.
+4. Rulați aplicația și testele cu comenzile din `README.md` al proiectului.
+5. Vreți să lucrați singuri? Porniți de la etapa anterioară, implementați etapa,
+   apoi verificați cu testele și comparați cu soluția.
+
+Cu git:
+```
+git clone https://github.com/ieeia-cursuri/HealthMonitor-DataBase-proiect
+cd HealthMonitor-DataBase-proiect
+git switch -c rezolvarea-mea etapa-02     # porniți de la etapa 2
+git diff etapa-02 etapa-03                 # ce s-a schimbat în etapa 3
+```
