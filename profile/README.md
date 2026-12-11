@@ -4,6 +4,8 @@ Bine ați venit! Aici găsiți proiectele de laborator, construite pas cu pas.
 Fiecare proiect are **etape**. La fiecare etapă puteți descărca codul, citi teoria
 și partea practică (online sau în Word) și rula testele.
 
+📖 **Toate cursurile, online: [ieeia-cursuri.github.io](https://ieeia-cursuri.github.io)**
+
 ## Proiecte
 
 | Curs | Proiect | Ultima etapă publicată | Document Word |
